@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | MOSH Planetarium</title>
+<meta name="description" content="Contact the MOSH Planetarium: ask about shows, field trips, membership, and rentals.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html">MOSH <span>Planetarium</span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.main-nav').classList.toggle('open')">&#9776;</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shows.html">Shows &amp; Times</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="visit.html">Plan a Visit</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="eyebrow">Bryan-Gooding Planetarium</div>
+  <h1>Contact Us</h1>
+  <p class="lead">Questions about a show, a field trip, a membership, or renting the theater? Send us a message and we will get back to you.</p>
+
+  <div class="section">
+    <form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); document.getElementById('form-note').textContent = 'Thank you — your message has been noted. We will be in touch once the form is connected.';">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required autocomplete="name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required autocomplete="email">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+    <p class="note" id="form-note" style="margin-top: 1.2rem;">This form will be connected soon. Messages sent here are not delivered yet — please check back once the form is live.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-wrap">
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shows.html">Shows &amp; Times</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="visit.html">Plan a Visit</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>Bryan-Gooding Planetarium &mdash; Museum of Science &amp; History, Jacksonville.</p>
+  </div>
+</footer>
+</body>
+</html>
