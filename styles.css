@@ -78,3 +78,5 @@ figcaption{color:var(--muted);font-size:.85rem;padding:10px 14px}
 
 .site-logo{width:min(420px,82vw);height:auto;display:block;margin:0 auto}
 .footer-logo{width:240px;max-width:70vw;height:auto}
+
+.footer-logo{display:block;margin:0 auto}
