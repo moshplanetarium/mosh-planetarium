@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mosh-planetarium.faisygeek.workers.dev/sitemap.xml
