@@ -102,3 +102,5 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 .contact-form button{align-self:flex-start;background:var(--gold);border:0;color:#1a1206;font-weight:700;padding:13px 28px;border-radius:999px;font-size:1rem;margin-top:16px}
 .contact-form input:disabled,.contact-form select:disabled,.contact-form textarea:disabled,.contact-form button:disabled{opacity:.65;cursor:not-allowed}
 @media(max-width:640px){.contact-form-wrap{padding:26px 20px}}
+.main-nav{position:sticky;top:0;z-index:50;background:rgba(6,13,36,.96);backdrop-filter:blur(6px);transition:transform .3s ease}
+.main-nav.nav-hidden{transform:translateY(-110%)}
