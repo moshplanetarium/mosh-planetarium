@@ -89,3 +89,5 @@ figcaption{color:var(--muted);font-size:.85rem;padding:10px 14px}
 @media(max-width:640px){.grid-2{grid-template-columns:1fr}}
 main p a,main li a,main td a{font-weight:400;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 main p a strong,main li a strong,main td a strong{font-weight:inherit}
+
+.post-hero{margin:22px 0 28px}.post-hero img{width:100%;max-height:520px;object-fit:contain;background:#08122e;border:1px solid var(--line);border-radius:14px}
