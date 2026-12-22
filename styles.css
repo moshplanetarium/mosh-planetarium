@@ -132,8 +132,8 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 .page-num.current{background:var(--gold);color:#1a1206;font-weight:700;border-color:var(--gold)}
 @media(min-width:641px) and (max-width:900px){
 .grid{grid-template-columns:repeat(2,1fr)}
-.post .grid,.related-grid{grid-template-columns:repeat(3,1fr);gap:16px}
-.post .card-img img{height:140px}
-.post .card-body{padding:14px}
-.post .card h3{font-size:1.05rem}
+.related-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+.related-grid .card-img img{height:140px}
+.related-grid .card-body{padding:14px}
+.related-grid .card h3{font-size:1.05rem}
 }
