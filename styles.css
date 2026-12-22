@@ -104,3 +104,9 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 @media(max-width:640px){.contact-form-wrap{padding:26px 20px}}
 .main-nav{position:sticky;top:0;z-index:50;background:rgba(6,13,36,.96);backdrop-filter:blur(6px);transition:transform .3s ease}
 .main-nav.nav-hidden{transform:translateY(-110%)}
+@media(max-width:640px){
+.main-nav{max-width:none;width:100%}
+.menu-btn{margin:8px auto;padding:7px 22px}
+.nav-links{position:absolute;top:100%;left:0;right:0;background:rgba(6,13,36,.98);border-bottom:1px solid var(--line);padding:10px 10px 16px;max-height:70vh;overflow:auto}
+.nav-links a{padding:8px 4px}
+}
