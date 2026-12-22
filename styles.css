@@ -115,3 +115,5 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 .nav-logo img{height:38px;width:auto}
 @media(max-width:640px){.nav-logo{left:10px}.nav-logo img{height:32px}.menu-btn{margin-left:auto;margin-right:12px}}
 @media(min-width:641px) and (max-width:980px){.nav-logo img{height:30px}.nav-links{gap:6px 18px;padding-left:150px}}
+.nav-logo{opacity:0;pointer-events:none;transition:opacity .25s ease}
+.main-nav.is-stuck .nav-logo{opacity:1;pointer-events:auto}
