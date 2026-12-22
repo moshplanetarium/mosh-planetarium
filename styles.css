@@ -110,3 +110,8 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 .nav-links{position:absolute;top:100%;left:0;right:0;background:rgba(6,13,36,.98);border-bottom:1px solid var(--line);padding:10px 10px 16px;max-height:70vh;overflow:auto}
 .nav-links a{padding:8px 4px}
 }
+.main-nav{position:sticky}
+.nav-logo{position:absolute;left:14px;top:50%;transform:translateY(-50%);display:block;line-height:0}
+.nav-logo img{height:38px;width:auto}
+@media(max-width:640px){.nav-logo{left:10px}.nav-logo img{height:32px}.menu-btn{margin-left:auto;margin-right:12px}}
+@media(min-width:641px) and (max-width:980px){.nav-logo img{height:30px}.nav-links{gap:6px 18px;padding-left:150px}}
