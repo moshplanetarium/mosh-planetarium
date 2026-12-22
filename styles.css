@@ -117,3 +117,11 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 @media(min-width:641px) and (max-width:980px){.nav-logo img{height:30px}.nav-links{gap:6px 18px;padding-left:150px}}
 .nav-logo{opacity:0;pointer-events:none;transition:opacity .25s ease}
 .main-nav.is-stuck .nav-logo{opacity:1;pointer-events:auto}
+
+.author-box{display:flex;gap:1.1rem;align-items:flex-start;background:#101d38;color:#f2ead8;border:1px solid #c9a44c;border-radius:14px;padding:1.4rem;margin:2.2rem 0}
+.author-avatar{flex:0 0 auto;width:64px;height:64px;border-radius:50%;background:#c9a44c;color:#101d38;font-weight:700;font-size:1.35rem;display:flex;align-items:center;justify-content:center;letter-spacing:.04em}
+.author-info h2{margin:.1rem 0 .15rem;color:#fff}
+.author-info .kicker{color:#c9a44c}
+.author-role{color:#c9a44c;margin:0 0 .6rem;font-size:.95rem}
+.author-info p:last-child{margin-bottom:0}
+@media(max-width:560px){.author-box{flex-direction:column}}
