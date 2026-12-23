@@ -124,7 +124,7 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 .author-info .kicker{color:#c9a44c}
 .author-role{color:#c9a44c;margin:0 0 .6rem;font-size:.95rem}
 .author-info p:last-child{margin-bottom:0}
-@media(max-width:560px){.author-box{flex-direction:column}}
+@media(max-width:560px){.author-box{flex-direction:column;align-items:center;text-align:center;padding:1.2rem 1rem}.author-avatar{width:88px;height:88px;margin:0 auto}}
 
 .pagination{display:flex;gap:10px;justify-content:center;align-items:center;margin:36px 0 8px;flex-wrap:wrap}
 .page-num{border:1px solid var(--line);color:var(--ink);text-decoration:none;padding:9px 16px;border-radius:999px}
