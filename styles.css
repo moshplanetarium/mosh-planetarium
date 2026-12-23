@@ -139,3 +139,13 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 .related-grid .card-body{padding:14px}
 .related-grid .card h3{font-size:1.05rem}
 }
+
+/* button feedback */
+.contact-form button,.news-form button{cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.contact-form button:hover,.news-form button:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.contact-form button:active,.news-form button:active{transform:translateY(1px) scale(.97);box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.contact-form button:focus-visible,.news-form button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.contact-form button.is-sending,.news-form button.is-sending{opacity:.85;cursor:wait;transform:none;box-shadow:none}
+.contact-form button.is-sending::before,.news-form button.is-sending::before{content:"";display:inline-block;width:14px;height:14px;margin-right:9px;vertical-align:-2px;border:2px solid rgba(26,18,6,.35);border-top-color:#1a1206;border-radius:50%;animation:btn-spin .7s linear infinite}
+@keyframes btn-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.contact-form button,.news-form button{transition:none}.contact-form button.is-sending::before,.news-form button.is-sending::before{animation-duration:1.6s}}
