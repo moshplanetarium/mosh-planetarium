@@ -26,14 +26,19 @@
 <p>We read every message and reply where we can, but we are a small blog and cannot promise a response to everything, or a fast one. Corrections are prioritised.</p>
 </div>
 <section class="contact-form-wrap"><h2>Send a message</h2>
-<p><em>Preview only — this form is not connected yet, so it doesn't send messages or collect addresses.</em></p>
-<form class="contact-form" onsubmit="return false">
+<p id="contact-success" hidden><strong>Thanks — your message has been sent.</strong> We read every message and reply where we can.</p>
+<form class="contact-form" action="https://formsubmit.co/faisygeek@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Mosh Planetarium contact form">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_next" value="https://moshplanetarium.org/contact/?sent=1">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <label for="contact-name">Name</label>
-<input id="contact-name" type="text" placeholder="Your name" disabled>
+<input id="contact-name" name="name" type="text" placeholder="Your name" required>
 <label for="contact-email">Email</label>
-<input id="contact-email" type="email" placeholder="Your email address" disabled>
+<input id="contact-email" name="email" type="email" placeholder="Your email address" required>
 <label for="contact-topic">Topic</label>
-<select id="contact-topic" disabled>
+<select id="contact-topic" name="topic">
 <option>Correction</option>
 <option>Planetarium suggestion</option>
 <option>Show tip</option>
@@ -41,7 +46,8 @@
 <option>Something else</option>
 </select>
 <label for="contact-message">Message</label>
-<textarea id="contact-message" rows="6" placeholder="Your message" disabled></textarea>
-<button type="submit" disabled>Send message</button>
+<textarea id="contact-message" name="message" rows="6" placeholder="Your message" required></textarea>
+<button type="submit">Send message</button>
 </form></section><section class="newsletter"><h2>One email a month</h2><p>New guides, show picks and stargazing notes, once a month. <em>Preview only — signup is not connected yet, so this form doesn't collect addresses.</em></p><form class="news-form" onsubmit="return false"><label class="sr" for="news-email">Email address</label><input id="news-email" type="email" placeholder="Your email address" disabled><button type="submit" disabled>Subscribe</button></form></section></main><footer class="site-footer"><div class="footer-inner"><p class="footer-title"><img class="footer-logo" src="/images/logo.svg" alt="Mosh Planetarium"></p><p>A blog about planetariums, shows and stargazing.</p><nav aria-label="Footer"><a href="/guides/">Guides</a><a href="/shows-and-events/">Shows &amp; Events</a><a href="/stargazing/">Stargazing</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-conditions/">Terms of Conditions</a></nav><p class="fine">Guides are general information; show schedules and tickets change, so check with the venue before you travel.</p></div></footer>
+<script>if(new URLSearchParams(location.search).get('sent')==='1'){var el=document.getElementById('contact-success');if(el)el.hidden=false;}</script>
 <script src="/script.js?v=3" defer></script></body></html>
