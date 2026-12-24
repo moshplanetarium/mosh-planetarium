@@ -149,3 +149,18 @@ main p a strong,main li a strong,main td a strong{font-weight:inherit}
 .contact-form button.is-sending::before,.news-form button.is-sending::before{content:"";display:inline-block;width:14px;height:14px;margin-right:9px;vertical-align:-2px;border:2px solid rgba(26,18,6,.35);border-top-color:#1a1206;border-radius:50%;animation:btn-spin .7s linear infinite}
 @keyframes btn-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.contact-form button,.news-form button{transition:none}.contact-form button.is-sending::before,.news-form button.is-sending::before{animation-duration:1.6s}}
+
+/* images fill frames — no letterbox bars (v35) */
+img{height:auto}
+figure{width:100%}
+.hero-fig,.post-hero,.post-fig,.card-img{width:100%;max-width:100%}
+.card-img{display:block}
+.hero-fig img{width:100%;height:100%;object-fit:cover;object-position:center;background:none}
+.card-img img{width:100%;height:200px;aspect-ratio:3/2;object-fit:cover;object-position:center;background:none}
+.related-grid .card-img img{height:140px}
+.post-hero img{width:100%;height:auto;aspect-ratio:16/10;max-height:none;object-fit:cover;object-position:center;background:none}
+.post-fig img,.post-body img{width:100%;height:auto;max-height:none;object-fit:cover;object-position:center;background:none}
+@media(max-width:640px){.post-hero img{aspect-ratio:4/3}.card-img img{height:210px}.related-grid .card-img img{height:210px}}
+/* diagrams/infographics: show full image, never crop labels (v35) */
+.post-hero.diagram,.post-fig.diagram{width:100%;overflow:visible}
+.post-hero.diagram img,.post-fig.diagram img{width:100%;height:auto;aspect-ratio:auto;max-height:none;object-fit:contain;object-position:center;background:none}
