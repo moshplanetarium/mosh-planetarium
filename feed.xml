@@ -6,7 +6,34 @@
     <atom:link href="https://moshplanetarium.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides to planetariums, shows, and stargazing from Mosh Planetarium.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:55:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:49:27 +0000</lastBuildDate>
+    <item>
+      <title>Planetarium Design Planning for Museums and Science Centers</title>
+      <link>https://moshplanetarium.org/planetarium-design-planning/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/planetarium-design-planning/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Planetarium design planning in nine steps: dome size, seats, sightlines, access, budget, and a printable owner's design brief for museums.</description>
+    </item>
+    <item>
+      <title>Planetarium Etiquette: Phones, Talking, and Late Entry</title>
+      <link>https://moshplanetarium.org/planetarium-etiquette/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/planetarium-etiquette/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Planetarium etiquette made simple: arrive early, turn your phone off, whisper, and stay seated. Real late-entry, photo, and food rules explained.</description>
+    </item>
+    <item>
+      <title>What Is a Planetarium Laser Show?</title>
+      <link>https://moshplanetarium.org/planetarium-laser-show/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/planetarium-laser-show/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>What is a planetarium laser show? How the beams draw on the dome, what music plays, ticket prices, safety, and tips for your first show.</description>
+    </item>
     <item>
       <title>Planetarium Field Trips and Lessons: A Teacher's Guide</title>
       <link>https://moshplanetarium.org/planetarium-field-trips-teachers-guide/</link>
