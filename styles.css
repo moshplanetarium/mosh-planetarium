@@ -164,3 +164,5 @@ figure{width:100%}
 /* diagrams/infographics: show full image, never crop labels (v35) */
 .post-hero.diagram,.post-fig.diagram{width:100%;overflow:visible}
 .post-hero.diagram img,.post-fig.diagram img{width:100%;height:auto;aspect-ratio:auto;max-height:none;object-fit:contain;object-position:center;background:none}
+
+.footer-name{font-weight:700;color:#f5c86b;margin:.5rem 0 0;font-size:1.1rem}
