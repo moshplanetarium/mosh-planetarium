@@ -6,7 +6,25 @@
     <atom:link href="https://moshplanetarium.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides to planetariums, shows, and stargazing from Mosh Planetarium.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:49:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:15:00 +0000</lastBuildDate>
+    <item>
+      <title>Sensory-Friendly Planetarium Shows: A Planning Guide</title>
+      <link>https://moshplanetarium.org/sensory-friendly-planetarium-shows/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/sensory-friendly-planetarium-shows/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Sensory-friendly planetarium shows explained: lights up, sound down, doors open, US venues, free social stories, and a printable pre-visit list.</description>
+    </item>
+    <item>
+      <title>International Day of Planetariums: What Happens on May 7</title>
+      <link>https://moshplanetarium.org/international-day-of-planetariums/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/international-day-of-planetariums/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>International Day of Planetariums is May 7 each year. Why the date moved from March, what happens on the day, and how to find an event near you.</description>
+    </item>
     <item>
       <title>Planetarium Design Planning for Museums and Science Centers</title>
       <link>https://moshplanetarium.org/planetarium-design-planning/</link>
