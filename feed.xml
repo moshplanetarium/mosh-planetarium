@@ -6,7 +6,25 @@
     <atom:link href="https://moshplanetarium.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides to planetariums, shows, and stargazing from Mosh Planetarium.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <item>
+      <title>How Long Is a Planetarium Show?</title>
+      <link>https://moshplanetarium.org/how-long-is-a-planetarium-show/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/how-long-is-a-planetarium-show/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Most planetarium shows last 25 to 50 minutes. Film and live-talk lengths at 17 US planetariums, plus how much time to plan for your visit.</description>
+    </item>
+    <item>
+      <title>How to Plan and Run a Planetarium Program</title>
+      <link>https://moshplanetarium.org/how-to-plan-and-run-a-planetarium-program/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/how-to-plan-and-run-a-planetarium-program/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>How to plan a planetarium program in seven steps: goals, audience, shows, staff, calendar, delivery and evaluation, with a printable annual plan.</description>
+    </item>
     <item>
       <title>Sensory-Friendly Planetarium Shows: A Planning Guide</title>
       <link>https://moshplanetarium.org/sensory-friendly-planetarium-shows/</link>
