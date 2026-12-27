@@ -6,7 +6,25 @@
     <atom:link href="https://moshplanetarium.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides to planetariums, shows, and stargazing from Mosh Planetarium.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <item>
+      <title>Why Planetariums Can Make You Dizzy, and How to Avoid It</title>
+      <link>https://moshplanetarium.org/why-planetariums-can-make-you-dizzy/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/why-planetariums-can-make-you-dizzy/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Planetariums can make you dizzy when your eyes see motion but your inner ear feels still. How to avoid it, who feels it most, and what helps.</description>
+    </item>
+    <item>
+      <title>How Does a Planetarium Work?</title>
+      <link>https://moshplanetarium.org/how-does-a-planetarium-work/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/how-does-a-planetarium-work/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>How a planetarium works: the dome, star and digital projectors, the computer that places every star, and the presenter who runs the show.</description>
+    </item>
     <item>
       <title>How Long Is a Planetarium Show?</title>
       <link>https://moshplanetarium.org/how-long-is-a-planetarium-show/</link>
