@@ -6,7 +6,25 @@
     <atom:link href="https://moshplanetarium.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides to planetariums, shows, and stargazing from Mosh Planetarium.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <item>
+      <title>What Did the Sky Look Like on the Night You Were Born?</title>
+      <link>https://moshplanetarium.org/what-did-the-sky-look-like-on-the-night-you-were-born/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/what-did-the-sky-look-like-on-the-night-you-were-born/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>See the sky on the night you were born for free with Stellarium: set your birthplace, date and time, find the Moon and planets, and make a round star map print.</description>
+    </item>
+    <item>
+      <title>Home Planetariums: Projectors, DIY Builds and Setup</title>
+      <link>https://moshplanetarium.org/home-planetariums/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/home-planetariums/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Home planetariums compared: buy a star projector, build a paper cup or cardboard dome, or use free Stellarium software, with prices, effort and room setup tips.</description>
+    </item>
     <item>
       <title>Holiday Planetarium Shows: What&#x27;s on in December</title>
       <link>https://moshplanetarium.org/holiday-planetarium-shows/</link>
