@@ -6,7 +6,25 @@
     <atom:link href="https://moshplanetarium.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides to planetariums, shows, and stargazing from Mosh Planetarium.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <item>
+      <title>Star Projector vs Galaxy Projector: Which Do You Want?</title>
+      <link>https://moshplanetarium.org/star-projector-vs-galaxy-projector/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/star-projector-vs-galaxy-projector/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Star projector vs galaxy projector: a star projector shows real stars in their true places, while a galaxy projector makes colored clouds and laser dots for mood.</description>
+    </item>
+    <item>
+      <title>Are Star Projectors Safe for Eyes?</title>
+      <link>https://moshplanetarium.org/are-star-projectors-safe-for-eyes/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/are-star-projectors-safe-for-eyes/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Are star projectors safe for eyes? LED disc models are the lower risk choice; laser models need the right class label, placement and rules for kids.</description>
+    </item>
     <item>
       <title>What Did the Sky Look Like on the Night You Were Born?</title>
       <link>https://moshplanetarium.org/what-did-the-sky-look-like-on-the-night-you-were-born/</link>
