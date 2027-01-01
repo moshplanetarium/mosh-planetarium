@@ -6,7 +6,25 @@
     <atom:link href="https://moshplanetarium.org/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides to planetariums, shows, and stargazing from Mosh Planetarium.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Are Home Planetariums Worth It?</title>
+      <link>https://moshplanetarium.org/are-home-planetariums-worth-it/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/are-home-planetariums-worth-it/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Are home planetariums worth it? Yes if you will learn the stars or relax under them most nights, and no if you only want one big wow that fades fast.</description>
+    </item>
+    <item>
+      <title>Sega Homestar Flux Review: Is the Best Home Planetarium Worth $259?</title>
+      <link>https://moshplanetarium.org/sega-homestar-flux-review/</link>
+      <guid isPermaLink="true">https://moshplanetarium.org/sega-homestar-flux-review/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <author>James Carter</author>
+      <dc:creator>James Carter</dc:creator>
+      <description>Sega Homestar Flux review: sharp real stars from a 60,000-star disc and no laser, but a high price, no app, and no planets that move.</description>
+    </item>
     <item>
       <title>Star Projector vs Galaxy Projector: Which Do You Want?</title>
       <link>https://moshplanetarium.org/star-projector-vs-galaxy-projector/</link>
